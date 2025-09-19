@@ -20,8 +20,8 @@ namespace AuthApi.Repositorios
 
         public async Task<Usuario> AddAsync(Usuario usuario)
         {
-            _context.Usuarios.Add(usuario);
-            await _context.SaveChangesAsync();
+            _context.Usuarios.Add(usuario);    
+            await _context.SaveChangesAsync();   
             return usuario;
         }
 
@@ -42,8 +42,6 @@ namespace AuthApi.Repositorios
 
 
         }
-
-
 
     }
 

@@ -8,7 +8,7 @@ namespace AuthApi.Servicios
         {
 
             await Task.Delay(10);
-            return new List<string> { "Caballero", "Castro" };
+            return new List<string> { "Salama", "Delgado" };
         }
 
         public async Task<string> ObtenerUsuarioPorIdAsync(int id)
