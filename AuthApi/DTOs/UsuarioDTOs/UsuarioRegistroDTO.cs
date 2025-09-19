@@ -1,9 +1,9 @@
 ﻿namespace AuthApi.DTOs.UsuarioDTOs
 {
-    public class UsuarioRegistroDto
+    public class UsuarioRegistroDTO
     {
-        public string Nombre { get; set; } = string.Empty!;
-        public string Email { get; set; } = string.Empty!;
-        public string Password { get; set; } = string.Empty!;
+        public string Nombre { get; set; } = "";
+        public string Email { get; set; } = "";
+        public string Password { get; set; } = "";
     }
 }

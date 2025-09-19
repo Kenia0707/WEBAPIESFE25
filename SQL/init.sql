@@ -1,0 +1,29 @@
+CREATE DATABASE IF NOT EXISTS apiauthdb; 
+USE apiauthdb; 
+
+CREATE TABLE IF NOT EXISTS roles ( 
+  Id INT NOT NULL AUTO_INCREMENT, 
+  Nombre VARCHAR(50) NOT NULL, 
+  PRIMARY KEY (Id), 
+  UNIQUE (Nombre) 
+); 
+
+CREATE TABLE IF NOT EXISTS usuarios ( 
+  Id INT NOT NULL AUTO_INCREMENT, 
+  Nombre VARCHAR(100) NOT NULL, 
+  Email VARCHAR(150) NOT NULL, 
+  PasswordHash VARCHAR(255) NOT NULL, 
+  RolId INT NOT NULL, 
+  PRIMARY KEY (Id), 
+  UNIQUE (Email), 
+  FOREIGN KEY (RolId) REFERENCES roles(Id) 
+); 
+
+CREATE TABLE IF NOT EXISTS CategoriaKJs (
+  Id INT NOT NULL AUTO_INCREMENT,
+  Nombre VARCHAR(150) NOT NULL,
+  PRIMARY KEY (Id)
+);
+
+INSERT INTO `roles` (`Id`, `Nombre`) VALUES (1, 'Admin') ON DUPLICATE KEY UPDATE Nombre=Nombre;
+INSERT INTO `roles` (`Id`, `Nombre`) VALUES (2, 'Usuario') ON DUPLICATE KEY UPDATE Nombre=Nombre;

@@ -4,9 +4,7 @@ namespace AuthApi.Interfaces
 {
     public interface IAuthService
     {
-        Task<UsuarioRespuestaDto> RegistrarAsync(UsuarioRegistroDto dto);
-        Task<string> LoginAsync(UsuarioLoginDto dto);
-        Task<IEnumerable<UsuarioListaDto>> GetUsuariosAsync();
+        Task<UsuarioRespuestaDto> RegistrarAsync(UsuarioRegistroDTO dto);
+        Task<UsuarioRespuestaDto?> LoginAsync(UsuarioLoginDto dto);
     }
-
 }

@@ -1,11 +1,12 @@
-﻿using AuthApi.Entidades;
+﻿using AuthApi.DTOs.UsuarioDTOs;
+using AuthApi.Entidades;
 
 namespace AuthApi.Interfaces
 {
     public interface IUsuarioRepository
     {
         Task<Usuario?> GetByEmailAsync(string email);
-        Task AddAsync(Usuario usuario);
-        Task<IEnumerable<Usuario>> GetAllAsync();
+        Task<Usuario> AddAsync(Usuario usuario);
+        Task<List<UsuarioListadoDto>> GetAllUsuariosAsync();
     }
 }
